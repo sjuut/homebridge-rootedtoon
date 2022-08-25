@@ -145,7 +145,7 @@ class RootedToon{
 			if (!err && response.statusCode == 200) {
 				this.log("response success");
 				var json = JSON.parse(body);
-				var output = (parseFloat(json.currentSetpoint) / 100).toFixed(1);
+				var output = (parseFloat(json.currentSetpoint) / 50).toFixed(0) / 2;
 				this.targetTemperature = output;
 				this.log("Target temperature is %s", this.targetTemperature);
 				callback(null, this.targetTemperature); // success
