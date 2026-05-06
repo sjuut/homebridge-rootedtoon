@@ -1,6 +1,6 @@
 {
   "name": "homebridge-rootedtoon",
-  "version": "1.0.5",
+  "version": "2.0.0",
   "description": "Homebridge Extension for Rooted Toon Thermostats",
   "main": "index.js",
   "repository": {
@@ -17,12 +17,11 @@
     "toon"
   ],
   "engines": {
-    "homebridge": ">=0.4.22",
-    "node": ">=6.9.1"
+    "homebridge": "^2.0.0",
+    "node": "^22 || ^24"
   },
-  "dependencies": {
-    "request": "^2.83.0",
-    "request-promise": "^4.2.2"
+  "peerDependencies": {
+    "homebridge": "^2.0.0"
   },
   "author": "byRobin81",
   "license": "ISC",
